@@ -1,0 +1,20 @@
+Metadata-Version: 2.4
+Name: test1
+Version: 0.0.1
+Summary: test1 is ...
+Author: arshan
+Author-email: example@gmail.com
+License: MIT license
+Classifier: p
+Classifier: y
+Classifier: t
+Classifier: h
+Classifier: o
+Classifier: n
+Requires-Python: >=3.6
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: license
+Dynamic: requires-python
+Dynamic: summary

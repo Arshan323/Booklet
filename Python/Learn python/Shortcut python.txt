@@ -1,0 +1,37 @@
+ctrl + f
+
+ctrl + r
+
+shift + alt + jahat
+
+ctrl + alt + l
+
+ctrl + alt + o
+
+ctrl + w
+
+ctrl + b
+
+ctrl + shift + a
+
+ctrl + q
+
+ctrl + shift + i
+
+ctrl + .
+
+ctrl + mouse
+
+ctr + z
+
+ctrl + shift + z
+
+ctrl + d
+
+ctrl + ~
+
+ctrl + space
+
+alt + enter
+
+shift + enter

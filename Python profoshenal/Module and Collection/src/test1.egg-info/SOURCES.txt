@@ -1,0 +1,8 @@
+pyproject.toml
+setup.py
+src/Main/__init__.py
+src/Main/p1.py
+src/test1.egg-info/PKG-INFO
+src/test1.egg-info/SOURCES.txt
+src/test1.egg-info/dependency_links.txt
+src/test1.egg-info/top_level.txt

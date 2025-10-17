@@ -1,0 +1,13 @@
+cd
+
+mkdir
+
+git init
+
+ls -ltrha
+
+ls -ltrha .git
+
+git status
+
+touch
